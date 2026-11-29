@@ -1,0 +1,3 @@
+[submodule "gilfoyle"]
+	path = gilfoyle
+	url = https://github.com/Suyashmkabra/gilfoyle.git
